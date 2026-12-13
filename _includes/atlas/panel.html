@@ -1,0 +1,44 @@
+{%- assign area = include.area -%}
+<section class="panel" id="{{ area.id }}" role="dialog" aria-modal="true" aria-labelledby="{{ area.id }}-title" hidden>
+  <div class="panel-bar wrap">
+    <div class="panel-nav">
+      <a class="back" href="{{ '/' | relative_url }}" data-close>← Map</a>
+      <span class="count">{{ area.num }} of {{ include.total }}</span>
+    </div>
+    <div class="panel-tools">
+      {% include atlas/minimap.html current=area.key %}
+      {% include atlas/theme-toggle.html %}
+    </div>
+  </div>
+  <div class="wrap"><div class="rule"></div></div>
+  <div class="panel-body wrap">
+    <div class="panel-text">
+      <div>
+        <div class="num">{{ area.num }}</div>
+        <h2 class="panel-title" id="{{ area.id }}-title" tabindex="-1" data-panel-title>{{ area.name }}</h2>
+      </div>
+      <p class="intro">{{ area.intro | escape }}</p>
+      <div>
+        <h3 class="skills-title">Skills in this area</h3>
+        <ul class="skills">
+          {%- for skill in area.skills %}
+          <li>{{ skill | escape }}</li>
+          {%- endfor %}
+        </ul>
+      </div>
+      <p class="connects">{{ area.connects }}</p>
+      <a class="next" href="#{{ area.next }}">Next: {{ area.next_label }} →</a>
+    </div>
+    <div class="panel-figs">
+      {%- for figure in area.figures %}
+      <figure>
+        <div class="fig-scroll">{% include atlas/figures/{{ figure.file }} %}</div>
+        <figcaption>
+          <span>{{ figure.caption | escape }}</span>
+          <button type="button" class="pause" data-pause data-paused="false">Pause</button>
+        </figcaption>
+      </figure>
+      {%- endfor %}
+    </div>
+  </div>
+</section>

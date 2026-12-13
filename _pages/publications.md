@@ -1,7 +1,7 @@
 ---
 permalink: /publications/
 title: "Publications"
-author_profile: true
+layout: atlas-page
 ---
 
 I have published 10+ peer-reviewed papers in top AI/NLP venues including ACL, CoNLL, IEEE, ACM, and Springer, covering topics in information extraction, knowledge graphs, and NLP for healthcare.
