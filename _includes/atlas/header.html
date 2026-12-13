@@ -8,6 +8,7 @@
     <div class="header-text">
       <p class="tagline">Senior researcher</p>
       <nav class="site-nav" aria-label="Main">
+        <a href="{{ '/about/' | relative_url }}"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About</a>
         <a href="{{ '/publications/' | relative_url }}"{% if page.url == "/publications/" %} aria-current="page"{% endif %}>Publications</a>
         <a href="{{ '/contact/' | relative_url }}"{% if page.url == "/contact/" %} aria-current="page"{% endif %}>Contact</a>
       </nav>

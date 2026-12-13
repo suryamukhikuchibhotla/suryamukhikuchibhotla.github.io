@@ -46,9 +46,13 @@
       var button = pauseButtonOf(svg);
       try {
         if (reduce) {
+          // the device asks for less motion: show the finished picture and let the visitor press Play
           svg.setCurrentTime(parseFloat(svg.getAttribute("data-end")) || 8);
           svg.pauseAnimations();
-          if (button) setPauseLabel(button, true);
+          if (button) {
+            setPauseLabel(button, true);
+            button.title = "Paused because this device is set to reduce motion";
+          }
         } else {
           svg.setCurrentTime(0);
           svg.unpauseAnimations();
