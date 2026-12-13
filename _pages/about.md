@@ -1,11 +1,12 @@
 ---
-# The home page is drawn by _layouts/atlas.html from _data/areas.yml; the text below is not shown on it.
-layout: atlas
-permalink: /
-title: "About me"
-redirect_from: 
-  - /about/
-  - /about.html
+layout: atlas-page
+permalink: /about/
+title: "About"
+photo:
+  src: /images/portrait.webp
+  alt: "Suryamukhi Kuchibhotla in a park, with trees and a white building in the background"
+  width: 800
+  height: 1000
 ---
 
 Hi, I'm Suryamukhi, an AI/ML researcher and engineer with 8+ years of experience building NLP and LLM systems, across both academic research and real-world applications.
@@ -16,8 +17,8 @@ Before this, I did my PhD at IIT Hyderabad, where I focused on entity and relati
 
 My broader interests include:
 - NLP and information extraction
-- LLM grounding, evaluation, and hallucination mitigation  
+- LLM grounding, evaluation, and hallucination mitigation
 - Knowledge graphs and ontology-driven AI
 - AI for regulated and high-stakes environments
 
-I'm based in Germany and open to collaborations and conversations. Please feel free to reach out!
+I'm based in Germany and open to collaborations and conversations. Please feel free to [reach out](/contact/)!
