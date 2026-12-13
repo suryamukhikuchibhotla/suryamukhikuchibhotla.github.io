@@ -1,7 +1,8 @@
 ---
+# The home page is drawn by _layouts/atlas.html from _data/areas.yml; the text below is not shown on it.
+layout: atlas
 permalink: /
 title: "About me"
-author_profile: true
 redirect_from: 
   - /about/
   - /about.html

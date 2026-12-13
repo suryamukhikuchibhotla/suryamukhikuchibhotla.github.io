@@ -1,0 +1,105 @@
+# Text for the six area panels on the home page (_layouts/atlas.html).
+# The island labels on the map are drawn in _includes/atlas/map.html. If you rename a skill here,
+# rename it there too so the map and the panel agree. The animations live in _includes/atlas/figures/.
+
+- id: graph-analytics
+  key: g
+  num: "01"
+  name: "Graph analytics"
+  intro: "Graph-based anomaly detection on networks too large to inspect by hand. My first research project used it on national tax data to find fraudulent taxpayer networks."
+  skills:
+    - "network analysis"
+    - "graph anomaly detection"
+    - "event-sequence mining"
+  connects: "Connects to <a href=\"#knowledge-graphs\">03 Knowledge graphs</a> through link prediction."
+  next: language-models
+  next_label: "02 Language models"
+  figures:
+    - file: graphs.html
+      caption: "Illustration: a ring of taxpayers invoicing each other in a loop stands out from normal trade."
+
+- id: language-models
+  key: l
+  num: "02"
+  name: "Language models"
+  intro: "Information extraction turns free text into data. It finds the entities in a sentence, works out how they relate, and writes the result as triples that software can query."
+  skills:
+    - "named entity recognition"
+    - "relation extraction"
+    - "entity linking"
+    - "clinical NLP"
+  connects: "Connects to <a href=\"#llm-agents\">04 LLM agents</a> through fine-tuning."
+  next: knowledge-graphs
+  next_label: "03 Knowledge graphs"
+  figures:
+    - file: language.html
+      caption: "Illustration: one sentence from a clinical note becomes two triples once its entities and the relations between them are found."
+
+- id: knowledge-graphs
+  key: k
+  num: "03"
+  name: "Knowledge graphs and ontologies"
+  intro: "The tags on a Q&A site such as Stack Overflow form a knowledge graph, in which some tags are subtopics of others and some are related. When a new tag appears, link prediction works out where it belongs."
+  skills:
+    - "knowledge graph construction"
+    - "knowledge representation"
+    - "ontology induction"
+  connects: "Connects to <a href=\"#graph-analytics\">01 Graph analytics</a> through link prediction, and to <a href=\"#llm-agents\">04 LLM agents</a> through biomedical ontologies."
+  next: llm-agents
+  next_label: "04 LLM agents"
+  figures:
+    - file: knowledge.html
+      caption: "Illustration: tags from questions form a graph of subtopics and related tags, and a new tag is placed by link prediction."
+
+- id: llm-agents
+  key: a
+  num: "04"
+  name: "LLM agents"
+  intro: "I build LLM systems that look up structured knowledge before they answer, and that cite where each claim comes from. RareDex goes from a patient’s phenotypes to ranked rare diseases and therapy options. GraphRAG answers from a patient’s diagnoses and treatments in a graph together with the closest passages in the notes."
+  skills:
+    - "retrieval-augmented generation"
+    - "GraphRAG"
+    - "multi-agent orchestration"
+    - "tool calling"
+    - "LLM evaluation"
+    - "hallucination mitigation"
+    - "traceability"
+  connects: "Connects to <a href=\"#language-models\">02 Language models</a> through fine-tuning, to <a href=\"#knowledge-graphs\">03 Knowledge graphs</a> through biomedical ontologies, and to <a href=\"#longitudinal-modelling\">06 Longitudinal modelling</a> through clinical notes."
+  next: time-series
+  next_label: "05 Time series"
+  figures:
+    - file: raredex.html
+      caption: "Illustration, not a real patient: RareDex maps the phenotypes to ontology terms, ranks candidate diseases, matches therapy at gene and variant level, and cites a source for every line."
+    - file: graphrag.html
+      caption: "Illustration, not a real patient: GraphRAG takes the treatment facts from the patient graph and the closest passage from the notes, and the LLM answers from both."
+
+- id: time-series
+  key: t
+  num: "05"
+  name: "Time series"
+  intro: "Forecasting from hospital data that changes from day to day. The example forecasts how many platelet units the hospital needs each day, so orders match use and fewer units expire."
+  skills:
+    - "time-series forecasting"
+    - "demand forecasting"
+  connects: "Connects to <a href=\"#longitudinal-modelling\">06 Longitudinal modelling</a> through temporal modelling."
+  next: longitudinal-modelling
+  next_label: "06 Longitudinal modelling"
+  figures:
+    - file: platelet.html
+      caption: "Illustration: six weeks of daily demand, a two-week forecast with its range, and the days that followed."
+
+- id: longitudinal-modelling
+  key: p
+  num: "06"
+  name: "Longitudinal modelling"
+  intro: "Psychiatric notes describe a patient day by day. Language models turn each note into a structured record, a longitudinal model follows how the patient improves or gets worse over the stay, and it flags stretches where the therapy does not match what the notes say."
+  skills:
+    - "clinical note structuring"
+    - "patient trajectory modelling"
+    - "documentation gap detection"
+  connects: "Connects to <a href=\"#llm-agents\">04 LLM agents</a> through clinical notes, and to <a href=\"#time-series\">05 Time series</a> through temporal modelling."
+  next: graph-analytics
+  next_label: "01 Graph analytics"
+  figures:
+    - file: stay.html
+      caption: "Illustration, not a real patient: each day’s note becomes a structured record, and the stretch where the notes say severe but the therapy stays the same is flagged as a documentation gap."

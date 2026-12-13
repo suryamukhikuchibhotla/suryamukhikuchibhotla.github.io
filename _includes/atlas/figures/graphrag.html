@@ -1,0 +1,51 @@
+<svg class="fig" role="img" aria-label="Animation: a question about a patient’s heart failure treatment is typed; GraphRAG takes the diagnosis and treatment facts from the patient graph, finds the closest passage in the notes by meaning, and an LLM answers from both with its sources" viewBox="0 0 760 520" data-end="10.6">
+<defs><clipPath id="ask"><rect x="30" y="52" width="700" height="34"><animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;700;700" keyTimes="0;0.02;0.14;1"></animate></rect></clipPath></defs>
+<rect width="760" height="520" style="fill: var(--paper)"></rect>
+<text x="20" y="32" style="font-size: 14px; font-weight: 800; fill: var(--ink)">GraphRAG</text>
+<text x="740" y="32" text-anchor="end" style="font-size: 11.5px; font-weight: 500; fill: var(--muted)">Illustrative case</text>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.92;0.98;1"></animate>
+<rect x="20" y="48" width="720" height="40" stroke-width="1" style="fill: var(--paper); stroke: var(--ink)"></rect>
+<text x="36" y="74" clip-path="url(#ask)" style="font-size: 15px; font-weight: 500; fill: var(--ink)">How is the patient’s heart failure treated, and why?</text>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.16;0.19;1"></animate><text x="20" y="116" style="font-size: 13px; font-weight: 700; fill: var(--ink)">Graph facts</text><text x="20" y="132" style="font-size: 11.5px; font-weight: 500; fill: var(--muted)">structured: diagnoses and treatments</text></g>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.18;0.24;1"></animate>
+<path d="M210 160L120 214M210 160L300 214M120 214L90 280M120 214L210 280M300 214L210 280M300 214L340 280" fill="none" stroke-width="1.5" style="stroke: var(--edge)"></path>
+<g stroke-width="1.5" style="fill: var(--paper); stroke: var(--ink)"><circle cx="210" cy="160" r="7"></circle><circle cx="120" cy="214" r="7"></circle><circle cx="300" cy="214" r="7"></circle><circle cx="90" cy="280" r="7"></circle><circle cx="210" cy="280" r="7"></circle><circle cx="340" cy="280" r="7"></circle></g>
+<g style="font-size: 12.5px; font-weight: 500; fill: var(--ink)"><text x="222" y="164">patient</text><text x="100" y="218" text-anchor="end">heart failure</text><text x="312" y="218">type 2 diabetes</text><text x="90" y="304" text-anchor="middle">sacubitril/valsartan</text><text x="210" y="304" text-anchor="middle">empagliflozin</text><text x="340" y="304" text-anchor="middle">metformin</text></g>
+<g style="font-size: 10.5px; font-weight: 600; fill: var(--muted)"><text x="150" y="172" text-anchor="end">diagnosed with</text><text x="96" y="250" text-anchor="end">treated with</text></g>
+</g>
+<circle cx="120" cy="214" r="13" fill="none" stroke-width="2.5" style="stroke: var(--accent)"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.26;0.29;1"></animate></circle>
+<path d="M120 214L90 280M120 214L210 280" fill="none" stroke-width="2.5" style="stroke: var(--accent)"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.29;0.33;1"></animate></path>
+<g style="fill: var(--accent)"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.31;0.34;1"></animate><circle cx="90" cy="280" r="7"></circle><circle cx="210" cy="280" r="7"></circle></g>
+<g style="font-family: 'Fragment Mono', ui-monospace, Menlo, monospace; font-size: 11.5px; fill: var(--ink)"><text x="20" y="334">(heart failure, treated with, sacubitril/valsartan)<animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.34;0.37;1"></animate></text><text x="20" y="352">(heart failure, treated with, empagliflozin)<animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.37;0.4;1"></animate></text></g>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.4;0.43;1"></animate><text x="440" y="116" style="font-size: 13px; font-weight: 700; fill: var(--ink)">Closest passages</text><text x="440" y="132" style="font-size: 11.5px; font-weight: 500; fill: var(--muted)">semantic search over the notes</text></g>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.42;0.45;1"></animate>
+<rect x="440" y="140" width="300" height="64" stroke-width="1" style="fill: var(--paper); stroke: var(--ink)"></rect>
+<text x="452" y="156" style="font-size: 10.5px; font-weight: 600; fill: var(--muted)">Discharge letter · 12 March</text>
+<text x="728" y="156" text-anchor="end" style="font-family: 'Fragment Mono', ui-monospace, Menlo, monospace; font-size: 11px; fill: var(--ink)">0.82</text>
+<text x="452" y="173" style="font-size: 12px; font-weight: 500; fill: var(--ink)">Empagliflozin started for the heart failure,</text>
+<text x="452" y="188" style="font-size: 12px; font-weight: 500; fill: var(--ink)">and it also helps with blood sugar.</text>
+<rect x="452" y="196" width="226" height="3" style="fill: var(--accent)"><animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;226;226" keyTimes="0;0.47;0.54;1"></animate></rect>
+</g>
+<g opacity="0.4"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0.4;0.4" keyTimes="0;0.44;0.47;0.55;0.58;1"></animate>
+<rect x="440" y="212" width="300" height="52" stroke-width="1" style="fill: var(--paper); stroke: var(--ink)"></rect>
+<text x="452" y="228" style="font-size: 10.5px; font-weight: 600; fill: var(--muted)">Echocardiogram · 10 March</text>
+<text x="728" y="228" text-anchor="end" style="font-family: 'Fragment Mono', ui-monospace, Menlo, monospace; font-size: 11px; fill: var(--ink)">0.61</text>
+<text x="452" y="245" style="font-size: 12px; font-weight: 500; fill: var(--ink)">Ejection fraction reduced to 35%.</text>
+<rect x="452" y="256" width="168" height="3" style="fill: var(--accent)"><animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;168;168" keyTimes="0;0.49;0.56;1"></animate></rect>
+</g>
+<g opacity="0.4"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1;0.4;0.4" keyTimes="0;0.46;0.49;0.55;0.58;1"></animate>
+<rect x="440" y="272" width="300" height="52" stroke-width="1" style="fill: var(--paper); stroke: var(--ink)"></rect>
+<text x="452" y="288" style="font-size: 10.5px; font-weight: 600; fill: var(--muted)">Ward round · 14 March</text>
+<text x="728" y="288" text-anchor="end" style="font-family: 'Fragment Mono', ui-monospace, Menlo, monospace; font-size: 11px; fill: var(--ink)">0.38</text>
+<text x="452" y="305" style="font-size: 12px; font-weight: 500; fill: var(--ink)">Less short of breath on the stairs.</text>
+<rect x="452" y="316" width="105" height="3" style="fill: var(--accent)"><animate attributeName="width" dur="12s" repeatCount="indefinite" values="0;0;105;105" keyTimes="0;0.51;0.5800000000000001;1"></animate></rect>
+</g>
+<rect x="440" y="140" width="300" height="64" fill="none" stroke-width="2.5" style="stroke: var(--accent)"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.55;0.58;1"></animate></rect>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.6;0.65;1"></animate><path d="M210 362V378H342M590 330V378H418M380 392V402" fill="none" stroke-width="1.2" style="stroke: var(--ink)"></path><path d="M376 401L380 408L384 401Z" style="fill: var(--ink)"></path><rect x="342" y="364" width="76" height="28" stroke-width="1.2" style="fill: var(--paper); stroke: var(--ink)"></rect><text x="380" y="383" text-anchor="middle" style="font-size: 12.5px; font-weight: 700; fill: var(--ink)">LLM</text></g>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.66;0.69;1"></animate><rect x="20" y="410" width="720" height="98" stroke-width="1.5" style="fill: var(--accent-faint); stroke: var(--accent)"></rect><text x="36" y="432" style="font-size: 12.5px; font-weight: 700; fill: var(--accent)">Answer</text></g>
+<text x="36" y="456" style="font-size: 16px; font-weight: 700; fill: var(--ink)">Sacubitril/valsartan and empagliflozin.<animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.69;0.72;1"></animate></text>
+<text x="36" y="477" style="font-size: 13.5px; font-weight: 500; fill: var(--ink)">Empagliflozin was started on 12 March for the heart failure, and it also helps with blood sugar.<animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.72;0.75;1"></animate></text>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.75;0.78;1"></animate><rect x="36.0" y="486" width="111.0" height="18" rx="3" style="fill: var(--accent-soft)"></rect><text x="42.0" y="499" style="font-family: 'Fragment Mono', ui-monospace, Menlo, monospace; font-size: 11px; fill: var(--accent)">graph · 2 facts</text></g>
+<g><animate attributeName="opacity" dur="12s" repeatCount="indefinite" values="0;0;1;1" keyTimes="0;0.75;0.78;1"></animate><rect x="155.0" y="486" width="190.2" height="18" rx="3" style="fill: var(--accent-soft)"></rect><text x="161.0" y="499" style="font-family: 'Fragment Mono', ui-monospace, Menlo, monospace; font-size: 11px; fill: var(--accent)">discharge letter · 12 March</text></g>
+</g>
+</svg>

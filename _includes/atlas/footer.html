@@ -1,0 +1,10 @@
+<footer class="site-footer wrap">
+  <div class="footer-row">
+  <p>© {{ site.time | date: "%Y" }} {{ site.author.name }}</p>
+  <nav aria-label="Elsewhere">
+    {% if site.author.googlescholar %}<a href="{{ site.author.googlescholar }}" rel="me noopener">Google Scholar</a>{% endif %}
+    {% if site.author.github %}<a href="https://github.com/{{ site.author.github }}" rel="me noopener">GitHub</a>{% endif %}
+    {% if site.author.researchgate %}<a href="{{ site.author.researchgate }}" rel="me noopener">ResearchGate</a>{% endif %}
+  </nav>
+  </div>
+</footer>

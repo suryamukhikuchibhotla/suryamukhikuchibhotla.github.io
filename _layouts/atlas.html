@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" class="no-js" data-theme="light">
+<head>
+{% include atlas/head.html %}
+</head>
+<body class="atlas home">
+<a class="skip" href="#main">Skip to content</a>
+{% include atlas/header.html home=true %}
+<main id="main" class="wrap home-main">
+  <h2 class="section-label">Research areas</h2>
+  <div class="rule"></div>
+  <div class="map-scroll">
+    {% include atlas/map.html %}
+  </div>
+  <div class="rule thin"></div>
+  <p class="legend">Each island is one of my research areas, and its towns are skills. Dotted lines join areas that share a method or a kind of data. Select an island to open it.</p>
+  <ol class="area-list">
+    {%- for area in site.data.areas %}
+    <li><a href="#{{ area.id }}"><span>{{ area.num }}</span>{{ area.name }}</a></li>
+    {%- endfor %}
+  </ol>
+</main>
+{%- assign total = site.data.areas | size | prepend: "0" | slice: -2, 2 %}
+{%- for area in site.data.areas %}
+{% include atlas/panel.html area=area total=total %}
+{%- endfor %}
+{% include atlas/footer.html %}
+<script src="{{ '/assets/js/atlas.js' | relative_url }}" defer></script>
+</body>
+</html>
