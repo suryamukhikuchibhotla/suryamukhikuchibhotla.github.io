@@ -1,12 +1,12 @@
 <header class="site-header wrap{% unless include.home %} compact{% endunless %}">
   {% if include.home %}
-  <h1 class="site-name">{{ site.author.name }}</h1>
+  <h1 class="site-name">{{ site.author.name }}, PhD</h1>
   {% else %}
-  <a class="site-name" href="{{ '/' | relative_url }}">{{ site.author.name }}</a>
+  <a class="site-name" href="{{ '/' | relative_url }}">{{ site.author.name }}, PhD</a>
   {% endif %}
   <div class="header-right">
     <div class="header-text">
-      <p class="tagline">AI/ML researcher and engineer</p>
+      <p class="tagline">Senior researcher</p>
       <nav class="site-nav" aria-label="Main">
         <a href="{{ '/publications/' | relative_url }}"{% if page.url == "/publications/" %} aria-current="page"{% endif %}>Publications</a>
         <a href="{{ '/contact/' | relative_url }}"{% if page.url == "/contact/" %} aria-current="page"{% endif %}>Contact</a>
